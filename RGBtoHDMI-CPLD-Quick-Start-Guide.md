@@ -9,24 +9,22 @@ https://github.com/solarmon/RGBtoHDMI/wiki/RGBtoHDMI-CPLD-Quick-Start-Guide
 # Requirements
 
 * A Raspberry Pi Zero, one of:
-  - A Rasberry Pi Zero 1.3 (No Wireless, No Header)
-  - Rasberry Pi Zero W (Wireless, No Header
+
+  - Rasberry Pi Zero 1.3 (No Wireless, No Header)
+  - Rasberry Pi Zero W (Wireless, No Header)
   - Rasberry Pi Zero WH (Wireless, Header)
 
-Note: You don't need wireless, but getting the WH version may be the easiest and most convenient. If there is no header, you will have to supply and solder on your own.
+**Note:** The solution doesn't use/need wireless, but getting the WH version may be the easiest and most convenient. If there is no header, you will have to source and solder it on yourself.
 
 * Micro SD card
   - for use in the Raspberry Pi for the firmware and for storing screenshots.
+  - The RGBtoHDMI Raspberry Pi software takes up less than 50MB of space, so most micro SD card storage sizes will be suitable.
 
 # Preparing the Raspberry Pi Firmware
 
-* Download the Raspberry Pi firmware from:
+* Download the latest Raspberry Pi firmware from:
 
 https://github.com/hoglet67/RGBtoHDMI/releases
-
-You need at least the 20210529 release:
-
-https://github.com/hoglet67/RGBtoHDMI/releases/tag/20210529_777ea4f
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
