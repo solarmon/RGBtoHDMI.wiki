@@ -4,6 +4,7 @@ Scan the following QR code to get a link to to this page:
 
 ![](https://github.com/solarmon/RGBtoHDMI/blob/main/CPLD/RGBtoHDMI-CPLD-Quick-Start-Guide.png)
 
+https://github.com/solarmon/RGBtoHDMI/wiki/RGBtoHDMI-CPLD-Quick-Start-Guide
 
 # Requirements
 
