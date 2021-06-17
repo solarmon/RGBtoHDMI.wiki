@@ -1,6 +1,6 @@
 # RGBtoHDMI CPLD Quick Start Guide
 
-Scan the following QR code to get a link to to this page:
+Scan the following QR code to get a link to this page:
 
 ![](https://github.com/solarmon/RGBtoHDMI/blob/main/CPLD/RGBtoHDMI-CPLD-Quick-Start-Guide.png)
 
