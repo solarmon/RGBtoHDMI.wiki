@@ -26,13 +26,15 @@ https://github.com/hoglet67/RGBtoHDMI/releases/tag/20210529_777ea4f
 
 If you are using only one menu button (BT1) you need to enable 1 button mode for these CPLD based RGBtoHDMI boards. The rest of these instructions are based on Single Mutton Mode.
 
-* Edit the following file on the mirco SD card:
+* Edit the following file on the micro SD card:
 
 `Profiles/Default.txt`
 
 set the 'single_button_mode' option to 1: 
 
 `single_button_mode=1`
+
+Save the file.
 
 Note: In single button mode (BT1) the the following actions are:
 
@@ -48,9 +50,9 @@ Note: In single button mode (BT1) the the following actions are:
 Note: Sometimes the recovery menu does not appear (screen is blank) you need to reboot again until it does appear.
 
 • You should see the CPLD Recovery screen.
-* Use short button presses to highlight '`6-12_BIT_RGB_CPLD`'
-* Long button press to select '`6-12_BIT_RGB_CPLD`'.
-* Long button select again to confirm
+* Use **short** button presses to highlight '`6-12_BIT_RGB_CPLD`'
+* **Long** button press to select '`6-12_BIT_RGB_CPLD`'.
+* **Long** button select again to confirm
 
 It should cycle through these different actions:
 - 'Erasing'
@@ -74,7 +76,7 @@ By default, the RGBtoHDMI does not have the right profile for use in an Amiga. Y
 
 Even when the correct **Amiga** profile is used, it is may not be calibrated for your Amiga. An auto calibration is required.
 
- - In OSD menu, quick button press until you get to "**Auto Calibrate Video Settings**" 
+ - In OSD menu, use **short** button presses until you get to "**Auto Calibrate Video Settings**" 
  - **Long** button press to select it.
  - **Long** button press again to confirm.
 
