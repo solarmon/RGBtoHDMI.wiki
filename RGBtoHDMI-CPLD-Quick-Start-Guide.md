@@ -32,7 +32,9 @@ https://github.com/hoglet67/RGBtoHDMI/releases/tag/20210529_777ea4f
 
 # Single Button Mode:
 
-If you are using only one menu button (BT1) you need to enable 1 button mode for these CPLD based RGBtoHDMI boards. The rest of these instructions are based on Single Mutton Mode.
+If you are using only single menu button (BT1) you need to enable single button mode for these CPLD based RGBtoHDMI boards. Otherwise, the default for CPLD boards is three button mode.
+
+The rest of the guide is based on **Single Button Mode**.
 
 * Edit the following file on the micro SD card:
 
@@ -42,7 +44,7 @@ set the 'single_button_mode' option to 1:
 
 `single_button_mode=1`
 
-Save the file.
+Don't forget to **save** the file!
 
 Note: In single button mode (BT1) the the following actions are:
 
