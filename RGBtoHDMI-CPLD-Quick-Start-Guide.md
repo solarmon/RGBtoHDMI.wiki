@@ -20,6 +20,9 @@ https://github.com/solarmon/RGBtoHDMI/wiki/RGBtoHDMI-CPLD-Quick-Start-Guide
   - for use in the Raspberry Pi for the firmware and for storing screenshots.
   - The RGBtoHDMI Raspberry Pi software takes up less than 50MB of space, so most micro SD card storage sizes will be suitable.
 
+* Mini HDMI adapter/cable
+  - The Raspberry Pi Zero has a mini HDMI connector, and this needs to be presented to the outside of the Amiga case.
+
 # Preparing the Raspberry Pi Firmware
 
 * Download the latest Raspberry Pi firmware from:
