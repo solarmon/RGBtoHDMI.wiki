@@ -62,13 +62,16 @@ Note: In single button mode (BT1) the the following actions are:
 
 **This step is required only if the CPLD chip has not already been programmed.**
 
-You should see the CPLD Recovery screen appear.
+If the CPLD chip has not been previously programmed, when you boot up the Pi (with HDMI connected) you should see the CPLD Recovery screen appear.
+
+
+![](https://github.com/solarmon/RGBtoHDMI/blob/main/CPLD/CPLD-Recovery-Menu.jpg)
 
 Note: Sometimes the recovery menu does not appear (screen is blank) you need to reboot again until it does appear. However, sometimes it can still stay blank even after a reboot. **BUT you can still program it by doing the button menu actions blindly.**
 
 • You should see the CPLD Recovery screen.
-* Use **short** button presses to highlight `6-12_BIT_RGB_CPLD`
-* **Long** button press to select `6-12_BIT_RGB_CPLD`.
+* Use **short** button presses to highlight `6-12_BIT_RGB_CPLD_v92`
+* **Long** button press to select `6-12_BIT_RGB_CPLD_v92`.
 * **Long** button select again to confirm
 
 It should cycle through these different actions:
