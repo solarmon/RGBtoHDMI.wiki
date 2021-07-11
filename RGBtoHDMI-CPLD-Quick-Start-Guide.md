@@ -17,7 +17,7 @@ https://github.com/solarmon/RGBtoHDMI/wiki/RGBtoHDMI-CPLD-Quick-Start-Guide
 **Note:** The RGBtoHDMI solution does not use or require wireless, but getting the WH version may be the easiest and most convenient. If there is no header, you will have to source and solder it on yourself.
 
 * Micro SD card
-  - for use in the Raspberry Pi for the firmware and for storing screenshots.
+  - for use in the Raspberry Pi for the firmware and for storing screen captures. (**short** press the menu button to take a screen capture, in Single Button Mode)
   - The RGBtoHDMI Raspberry Pi software takes up less than 50MB of space, so most micro SD card storage sizes will be suitable.
 
 * Mini HDMI adapter/cable
