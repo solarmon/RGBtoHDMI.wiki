@@ -23,6 +23,18 @@ https://github.com/solarmon/RGBtoHDMI/wiki/RGBtoHDMI-CPLD-Quick-Start-Guide
 * Mini HDMI adapter/cable
   - The Raspberry Pi Zero has a mini HDMI connector, and this needs to be presented to the outside of the Amiga case.
 
+# Pi Oritentation
+
+Please make sure you orientate the Pi correctly on to the RGBtoHDMI boards, otherwise you may damage it.
+
+For **RGBtoHDMI Amiga Denise DIP CPLD**
+
+![](https://github.com/solarmon/RGBtoHDMI/blob/main/CPLD/RGBtoHDMI%20Amiga%20Denise%20DIP%20CPLD/RGBtoHDMI%20Amiga%20Denise%20DIP%20CPLD%20-%20Top%20with%20Pi.png)
+
+For **RGBtoHDMI Amiga Denise CPLD FFC**
+
+![](https://github.com/solarmon/RGBtoHDMI/blob/main/CPLD/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20Top%20with%20Pi.png)
+
 # Preparing the micro SD card
 
 * Make sure the micro SD card is formatted as FAT32.
