@@ -23,7 +23,7 @@ https://github.com/solarmon/RGBtoHDMI/wiki/RGBtoHDMI-CPLD-Quick-Start-Guide
 * Mini HDMI adapter/cable
   - The Raspberry Pi Zero has a mini HDMI connector, and this needs to be presented to the outside of the Amiga case.
 
-# Pi Oritentation
+# Pi Orientation
 
 Please make sure you orientate the Pi correctly on to the RGBtoHDMI boards, otherwise you may damage it.
 
