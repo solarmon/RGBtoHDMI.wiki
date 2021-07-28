@@ -35,6 +35,10 @@ For **RGBtoHDMI Amiga Denise CPLD FFC**
 
 ![](https://github.com/solarmon/RGBtoHDMI/blob/main/CPLD/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC/RGBtoHDMI%20Amiga%20Denise%20CPLD%20FFC%20-%20Top%20with%20Pi.png)
 
+# FFC Flex Cable and Connector
+
+When connecting the FFC Flex cable to the FFC connector the **blue** side of it must be facing **up**.
+
 # Preparing the micro SD card
 
 * Make sure the micro SD card is formatted as FAT32.
