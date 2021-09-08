@@ -43,9 +43,13 @@ When connecting the FFC Flex cable to the FFC connector the **blue** side of it 
 
 * Make sure the micro SD card is formatted as FAT32.
 
-* Download the latest Raspberry Pi firmware from:
+* Download the latest Raspberry Pi **stable** firmware from:
 
 https://github.com/hoglet67/RGBtoHDMI/releases
+
+or the **beta** releases from:
+
+https://github.com/IanSB/RGBtoHDMI/releases
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
@@ -86,8 +90,8 @@ If the CPLD chip has not been previously programmed, when you boot up the Pi (wi
 Note: Sometimes the recovery menu does not appear (screen is blank) you need to reboot again until it does appear. However, sometimes it can still stay blank even after a reboot. **BUT you can still program it by doing the button menu actions blindly.**
 
 • You should see the CPLD Recovery screen.
-* Use **short** button presses to highlight `6-12_BIT_RGB_CPLD_v92`
-* **Long** button press to select `6-12_BIT_RGB_CPLD_v92`.
+* Use **short** button presses to highlight `6-12_BIT_RGB_CPLD_v92` (or `6-12_BIT_RGB_CPLD_v94` in newer versions)
+* **Long** button press to select `6-12_BIT_RGB_CPLD_v92` (or `6-12_BIT_RGB_CPLD_v94` in newer versions)
 * **Long** button select again to confirm
 
 It should cycle through these different actions:
@@ -122,3 +126,9 @@ Make sure the changes have been saved to your Raspberry Pi.
 - In OSD menu, Use **short** button presses until you get to "**Save Configuration**"
 * **Long** button press to select "**Save Configuration**"
 * **Short** button press to get to 'Return' and long press to exit the OSD menu.
+
+# Issues and Support
+
+If you have any issues with the initial setup and use of this RGBtoHDMI board then please raise a ticket at:
+
+https://github.com/solarmon/RGBtoHDMI/issues
