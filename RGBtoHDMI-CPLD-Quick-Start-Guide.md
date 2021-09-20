@@ -106,7 +106,7 @@ Once the CPLD chip is programmed, you can now proceed with the initial setup and
 
 By default, the RGBtoHDMI does not have the right profile for use in an Amiga. You need to make sure the `Amiga` profile is used.
 
-* In OSD menu, *short** button press to got to **Profile**.
+* In OSD menu, **short** button press to got to **Profile**.
 - **Long** button press to  select **Profile**. 
 - **Short** button press until it changes to `Amiga`. (Default is `Acorn Electron`, so it should be the next one).
 - **Long** button press to go back up the OSD menu.
